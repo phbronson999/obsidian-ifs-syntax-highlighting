@@ -29,7 +29,7 @@ const RULES = [
     ['kw-modifier',     /^(?:crud|from|keys|ludependencies|attribute|reference|array|defaultwhere|initialcheck|supportwarnings|parameter|include|category|label|editable|fetch|format|required|maxlength|multiline|where|size|using|orderby|editmode|startupmode|savemode|bind|enabled|mode|input|output|execute|bulkexecute|navigate|bulknavigate|parent|at|index|finish|cancel|dataRow|component|layer|description|states|startstate|state|endstate|transitionTo|on|always)(?![A-Za-z0-9_])/],
     // PascalCase identifiers: entity names, projection names, fragment names
     ['entity-name',     /^[A-Z][A-Za-z0-9_]*/],
-    // Plain lowercase identifiers (consumed but not coloured, for efficiency)
+    // Plain lowercase identifiers (consumed but not colored, for efficiency)
     ['plain',           /^[a-z_][A-Za-z0-9_]*/],
     // Numbers
     ['number',          /^\d+(?:\.\d+)?(?![A-Za-z_])/],
@@ -102,7 +102,7 @@ function tokenize(source) {
             const m = rem.match(re);
             if (m) {
                 if (cls === 'plain') {
-                    html += esc(m[0]); // no span — plain identifiers stay default colour
+                    html += esc(m[0]); // no span — plain identifiers stay default color
                 } else {
                     html += `<span class="token ${cls}">${esc(m[0])}</span>`;
                 }

@@ -2,7 +2,7 @@
 
 An [Obsidian](https://obsidian.md) plugin that adds reading-mode syntax highlighting for the **IFS Cloud Marble / PLVC** declarative language.
 
-Code blocks tagged ` ```plvc `, ` ```marble `, or ` ```ifs-marble ` are rendered with colour-coded tokens matching the VS Code Dark+ / Light+ palette used by the IFS Marble VS Code extension.
+Code blocks tagged ` ```plvc `, ` ```marble `, or ` ```ifs-marble ` are rendered with color-coded tokens matching the VS Code Dark+ / Light+ palette used by the IFS Marble VS Code extension.
 
 > **Disclaimer:** This is an independent, community-built plugin. It is **not affiliated with, endorsed by, or sponsored by IFS AB or IFS Cloud**. "IFS", "IFS Cloud", and "Marble" are referenced solely to describe compatibility with that language/product; all related trademarks belong to their respective owners.
 
@@ -11,7 +11,7 @@ Code blocks tagged ` ```plvc `, ` ```marble `, or ` ```ifs-marble ` are rendered
 ## Features
 
 - **Self-contained tokenizer** — no dependency on `window.Prism` or any external library; works reliably regardless of Obsidian's internal state
-- **Theme-aware colours** — automatically switches between VS Code Dark+ and Light+ palettes based on Obsidian's `body.theme-dark` / `body.theme-light` class
+- **Theme-aware colors** — automatically switches between VS Code Dark+ and Light+ palettes based on Obsidian's `body.theme-dark` / `body.theme-light` class
 - **Three language tags** — registers handlers for `plvc`, `marble`, and `ifs-marble`
 - **Full token coverage**:
   - Comments (`//`, `/* */`, `--`, section dividers)
@@ -66,11 +66,11 @@ Switch to **Reading view** to see the highlighted output.
 
 ---
 
-## Colour Palette
+## Color Palette
 
 ### Dark theme (VS Code Dark+)
 
-| Token | Colour |
+| Token | Color |
 |-------|--------|
 | Comment | `#6A9955` green italic |
 | String | `#CE9178` salmon |
@@ -87,7 +87,7 @@ Switch to **Reading view** to see the highlighted output.
 
 ### Light theme (VS Code Light+)
 
-| Token | Colour |
+| Token | Color |
 |-------|--------|
 | Comment | `#008000` green italic |
 | String | `#A31515` dark red |
@@ -108,7 +108,7 @@ Switch to **Reading view** to see the highlighted output.
 
 Tested with Obsidian 1.x (desktop and mobile). The plugin registers standard `registerMarkdownCodeBlockProcessor` handlers and has no platform-specific dependencies, so `isDesktopOnly` is `false`.
 
-If you use the **Code Styler** community plugin, add `plvc, marble, ifs-marble` to its **Excluded Languages** setting to prevent it from re-wrapping and overwriting the token colours.
+If you use the **Code Styler** community plugin, add `plvc, marble, ifs-marble` to its **Excluded Languages** setting to prevent it from re-wrapping and overwriting the token colors.
 
 ---
 

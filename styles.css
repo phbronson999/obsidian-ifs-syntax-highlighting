@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Marble / PLVC syntax highlighting — VS Code Dark+ / Light+ colour palette
-   Colours are hardcoded (not CSS-variable-mapped) so they stay stable across
+   Marble / PLVC syntax highlighting — VS Code Dark+ / Light+ color palette
+   Colors are hardcoded (not CSS-variable-mapped) so they stay stable across
    Obsidian themes. Dark vs. light is controlled by Obsidian's body classes:
      body.theme-dark  → VS Code Dark+ palette
      body.theme-light → VS Code Light+ palette
@@ -26,7 +26,7 @@
 }
 
 /* ==========================================================================
-   DARK THEME  (VS Code Dark+ colours)
+   DARK THEME  (VS Code Dark+ colors)
    ========================================================================== */
 
 /* Comments — #6A9955 green, italic */
@@ -98,7 +98,7 @@ body.theme-dark .marble-block code {
 }
 
 /* ==========================================================================
-   LIGHT THEME  (VS Code Light+ colours)
+   LIGHT THEME  (VS Code Light+ colors)
    ========================================================================== */
 
 /* Comments — #008000 green, italic */
